@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Console", "лб3передел\Console.csproj", "{899C9619-7732-4AB0-9758-902128F367A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsFormsApp", "WindowsFormsApp2\WindowsFormsApp.csproj", "{788BF495-C991-450B-992F-ECE0FB956DEC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{899C9619-7732-4AB0-9758-902128F367A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{899C9619-7732-4AB0-9758-902128F367A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{899C9619-7732-4AB0-9758-902128F367A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{899C9619-7732-4AB0-9758-902128F367A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{788BF495-C991-450B-992F-ECE0FB956DEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{788BF495-C991-450B-992F-ECE0FB956DEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{788BF495-C991-450B-992F-ECE0FB956DEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{788BF495-C991-450B-992F-ECE0FB956DEC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EFCFA700-2E1C-48E7-904C-2921DD759AFD}
+	EndGlobalSection
+EndGlobal

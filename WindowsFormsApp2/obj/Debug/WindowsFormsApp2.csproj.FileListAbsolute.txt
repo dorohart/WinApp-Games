@@ -1,0 +1,32 @@
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe.config
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.pdb
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.AssemblyReference.cache
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Properties.Resources.resources
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.GenerateResource.cache
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.CoreCompileInputs.cache
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.pdb
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Menu.resources
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Author.resources
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.SortArr.resources
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.GameSaper.resources
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form33.resources
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form66.resources
+C:\Users\Doroh\source\repos\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe.config
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.AssemblyReference.cache
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe.config
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.pdb
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe.config
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.pdb
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Menu.resources
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Author.resources
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form33.resources
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.SortArr.resources
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.GameSaper.resources
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form66.resources
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Properties.Resources.resources
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.GenerateResource.cache
+C:\Users\Doroh\Downloads\Telegram Desktop\лб3передел\лб3передел\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.CoreCompileInputs.cache

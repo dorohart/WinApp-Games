@@ -1,0 +1,7 @@
+C:\Users\Doroh\source\repos\лб3передел\лб3передел\bin\Debug\лб3передел.exe.config
+C:\Users\Doroh\source\repos\лб3передел\лб3передел\bin\Debug\лб3передел.exe
+C:\Users\Doroh\source\repos\лб3передел\лб3передел\bin\Debug\лб3передел.pdb
+C:\Users\Doroh\source\repos\лб3передел\лб3передел\obj\Debug\лб3передел.csproj.AssemblyReference.cache
+C:\Users\Doroh\source\repos\лб3передел\лб3передел\obj\Debug\лб3передел.csproj.CoreCompileInputs.cache
+C:\Users\Doroh\source\repos\лб3передел\лб3передел\obj\Debug\лб3передел.exe
+C:\Users\Doroh\source\repos\лб3передел\лб3передел\obj\Debug\лб3передел.pdb
